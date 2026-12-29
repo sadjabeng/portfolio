@@ -86,7 +86,7 @@ section h2 {
     margin-top: 15px;
     padding: 10px 20px;
     background: #1e40af;
-    color: white;
+    color: blue;
     border: none;
     cursor: pointer;
     border-radius: 5px;
@@ -94,7 +94,7 @@ section h2 {
 
 footer {
     background: #0f172a;
-    color: white;
+    color: yellow;
     text-align: center;
     padding: 20px;
 }
