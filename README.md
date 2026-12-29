@@ -1,3 +1,3 @@
 # senyoadjabengportfolio
 I love tech and enjoy fixing problems.
-Testing, testing
+Testing, testing, one, two
