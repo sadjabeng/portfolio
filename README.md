@@ -1,45 +1,84 @@
 
-# Hey, I'm Senyo Adjabeng 👋
 
-### 💻 IT Support Tech | 🚀 Healthcare Operations 
+<h1 align="center">Hi 👋, I'm Senyo Adjabeng</h1>
 
-I'm passionate about building software, exploring new technologies, and solving real-world problems through code.
+<h3 align="center">Aspiring Software Developer | Tech Enthusiast 🚀</h3>
 
-- 🔭 Currently working on: **Your Project**
-- 🌱 Currently learning: **Your Technologies**
-- 💬 Ask me about: **Programming, Web Development, AI**
-- 📫 Reach me: **your.email@example.com**
+<p align="center">
+  Passionate about technology, programming, and creating innovative solutions.
+</p>
 
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| Project One | Your project description | React, Node.js |
-| Project Two | Your project description | Python, Flask |
-| Project Three | Your project description | JavaScript |
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sadjabeng&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views"/>
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+## 👨‍💻 About Me
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+- 👋 Hi, I'm Senyo Adjabeng.
+- 💻 Passionate about software development and technology.
+- 🌱 Always learning and improving my programming skills.
+- 🚀 Interested in building useful and innovative projects.
+- 🎯 Focused on growing as a developer.
+- ⚡ I enjoy solving problems and learning new things.
 
+---
+
+## 🛠️ Languages and Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,git,github,vscode" />
+</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sadjabeng&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadjabeng&layout=compact&theme=tokyonight"/>
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=sadjabeng&theme=tokyonight" alt="GitHub streak"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/sadjabeng?tab=repositories">
+    <img src="https://img.shields.io/badge/View_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+Check out my repositories to see what I'm building and learning!
 
 ---
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+<p align="center">
+  <a href="https://github.com/sadjabeng">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
+---
+
+<h3 align="center">✨ Thanks for visiting my profile!</h3>
+
+<p align="center">
+  <i>Keep learning. Keep building. Keep growing.</i> 🚀
+</p>
+
 
